@@ -1,0 +1,5 @@
+{
+  "name": "Harris Hip Score ROM Calculator",
+  "description": "A specialized calculator for the Range of Motion (ROM) component of the Harris Hip Score assessment.",
+  "requestFramePermissions": []
+}
